@@ -58,7 +58,7 @@ server:
   request:
     header:
       forwarded:
-        strategy: native
+        strategy: WEB_SERVER
   servlet:
     context-path: /api
   tomcat:
