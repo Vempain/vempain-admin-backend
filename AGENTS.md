@@ -231,7 +231,7 @@ review and update of `vempain-cli`. Keep the CLI's commands and tests aligned wi
   expiry and an IPv4/IPv6 network (`fi.poltsi.vempain.tools.NetworkMatcher`, a plain address is /32 or /128) and is bound to the
   administrator who created it. `ApiTokenAuthenticationFilter` (registered through the auth library's `additionalAuthenticationFilters`
   hook, before the JWT filter) reads `Constants.API_TOKEN_HEADER` (`X-Vempain-Api-Token`), checks hash, expiry and the request's
-  remote address against the network (Tomcat's `forward-headers-strategy: native` resolves it behind Traefik), authenticates the
+  remote address against the network (Tomcat's `server.request.header.forwarded.strategy: WEB_SERVER` resolves it behind Traefik), authenticates the
   request as the owner with the extra `API_TOKEN` authority, and only for the service endpoints in its `ALLOWED` list (site file
   ingest/delete/users, paged site files, data set CRUD, the paged data set listing and the data set grantee lookup); anything else answers 403, an invalid token 401. The network of a new token is
   proposed by `GET /admin-management/api-tokens/default-network` (`ApiTokenService.defaultNetwork`): with

@@ -1,7 +1,7 @@
 [versions]
 release = "0.0.1-SNAPSHOT"
 java = "25"
-spring-boot = "4.1.2"
+spring-boot = "4.2.0"
 commons-codec = "1.22.1"
 commons-lang3 = "3.21.0"
 commons-text = "1.15.0"
@@ -22,8 +22,8 @@ springdoc = "3.1.1"
 swagger = "2.2.55"
 testcontainers = "2.0.5"
 thumbnailator = "0.4.21"
-vempain-auth = "1.1.1"
-vempain-common = "1.1.1"
+vempain-auth = "1.1.2"
+vempain-common = "1.1.2"
 
 [plugins]
 spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
